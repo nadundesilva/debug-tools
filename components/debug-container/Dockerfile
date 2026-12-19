@@ -1,4 +1,4 @@
-FROM ubuntu:24.04@sha256:c35e29c9450151419d9448b0fd75374fec4fff364a27f176fb458d472dfc9e54
+FROM ubuntu:24.04@sha256:b70dd3c4c01054b2d52f59986b17a9b070612a0a8eee1bc8a8dde885bd120e18
 
 # renovate: datasource=repology depName=ubuntu_24_04/curl versioning=deb
 ARG CURL_VERSION="8.5.0-2ubuntu10.6"
